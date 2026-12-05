@@ -6,7 +6,8 @@ Computer Engineering student from Türkiye, currently on an Erasmus+ exchange at
 
 - **Offensive security.** Top 3% on TryHackMe, plus a lot of evenings on Hack The Box and Proving Grounds. I'm preparing for the OSCP.
 - **Homelab.** Three mini PCs and a switch running a Kubernetes cluster that I harden control by control and then attack from inside, each step with a before/after result. It's where I try out network policies, runtime enforcement, AI agent sandboxing and anything I'd rather not try on a real network.
-- **Code.** Mostly Python, C/C++ and Java, with some Go for networking tools.
+- **Software.** Web apps and APIs with CI that actually tests them: Foothold runs unit, browser end-to-end and real-database tests on every push.
+- **Code.** Mostly Python. C, C++ and Java from university courses, and Go for Vaigil and my networking tools, written with AI help.
 
 ## Projects
 
@@ -14,7 +15,8 @@ Computer Engineering student from Türkiye, currently on an Erasmus+ exchange at
 - [homelab-k8s-security](https://github.com/miracaral/homelab-k8s-security): securing my Kubernetes homelab control by control, then attacking it from inside: 7 of 7 container-breakout pods refused, a path from a pod to my home network found and closed, and a security audit before publishing.
 - [k8s-agent-sandbox](https://github.com/miracaral/k8s-agent-sandbox): runs an AI coding agent (Gemini CLI) as short-lived Kubernetes pods where a misbehaving agent can do as little as possible, controlled by one CLI with a kill switch and a daily limit. Tested against prompt injection hidden in a repository.
 - [openssl-pki-homelab](https://github.com/miracaral/openssl-pki-homelab): a multi-tier PKI built with OpenSSL, plus an mTLS demo that turns away revoked certificates.
-- [Foothold](https://github.com/miracaral/foothold): a pentest and CTF companion that fills your target into every command. A vanilla JS front end that works offline, plus an optional Java / Micronaut API on Oracle Database, tested in CI against a real Oracle container and deployed to my Kubernetes homelab.
+- [Foothold](https://github.com/miracaral/foothold): a pentest and CTF companion that fills your target into every command. A vanilla JS front end that works without a server, plus an optional Java / Micronaut API on Oracle Database, tested in CI against a real Oracle container and deployed to my Kubernetes homelab.
+- [fastapi-todo-api](https://github.com/miracaral/fastapi-todo-api): a FastAPI REST API with JWT auth, per-user data, Alembic migrations and 12 pytest tests in CI. My first version let anyone sign up as admin; the fix and a regression test are in the repo.
 - [go-network-tools](https://github.com/miracaral/go-network-tools): port scanners, an echo server and a port forwarder, written in Go to understand TCP properly.
 - [software-engineering-fundamentals](https://github.com/miracaral/software-engineering-fundamentals): my study projects in C, C++, Java, Scala and Python, organised by topic.
 
@@ -31,6 +33,7 @@ Computer Engineering student from Türkiye, currently on an Erasmus+ exchange at
 
 ## Right now
 
+- Looking for a software engineering, developer tooling or security internship from February 2027.
 - Vaigil: an open-source security layer for AI agents that checks every tool call an agent makes.
 - Studying for the OSCP.
 - Version 2 of k8s-agent-sandbox: a Claude Code runner, an ops agent you can ask about the cluster, and agents that review each other's work.
